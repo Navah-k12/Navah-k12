@@ -1,55 +1,64 @@
-<h1 align="center">Hola, soy <a href="https://github.com/Aryagm">Bryan Navarrete</a><img src="https://github.com/Kathryn-Jie/Kathryn-Jie/blob/main/wave.gif" width="60px"/></h1>
-
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Estudiante+de+Programación..&hearts;++;Back-End/Front-End,;Me+facina+el+desarrollo..,;Móvil+y+Videojuegos,;Amo+el+deporte🏐,;Abierto+a+nuevos+aprendizajes+y;Oportunidades..🧠">
-  </a>
+  <a href="https://navah-k12.github.io/Portfolio/"><img src="assets/banner.svg" alt="NAVA. — Bryan Navarrete: desarrollo de software, apps móviles y videojuegos" width="100%"></a>
 </p>
 
-## <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="50px"></picture> Acerca de mí
+<h1 align="center"><a href="https://github.com/Navah-k12">Hola, soy Bryan «Nava» Navarrete</a></h1>
 
-<img align="right" src="https://media.giphy.com/media/QvpqTCiEcwtvx6wwJK/giphy.gif" width="270" height="270" frameBorder="0" class="giphy-embed" allowFullScreen>
+<h2><img src="assets/seccion-01-inicio.svg" alt="01 INICIO — Lo que hago, en corto." width="100%"></h2>
 
-Soy estudiante de la Universidad Tecnológica de Cancún (UTC). Actualmente estoy estudiando Ingeniería en Desarrollo y Gestión de Software. Soy apasionado por aprender, desarrollar nuevas habilidades y mejorar cada día. Me gusta escuchar música mientras trabajo o aprendo cosas nuevas, hacer ejercicio y practicar deporte. También me interesan el desarrollo de videojuegos y el desarrollo móvil.
+Estudiante de **Ingeniería en Desarrollo y Gestión de Software** en la **UT Cancún** (cursando, 2025 – 2027) y **TSU en Tecnologías de la Información** por la misma universidad. He creado una app móvil en Kotlin, un videojuego en Unity con C#, una plataforma de invitaciones web y una PWA. Busco unirme a un equipo de tecnología para mejorar, aprender más y fortalecer mi perfil.
 
-- 🎓 &nbsp; Estoy titulado como Técnico Superior Universitario en Tecnologías de la Información.
-- 🎓 &nbsp; Actualmente estoy cursando mi último año de Ingeniería en Desarrollo y Gestiòn de Software.
+📍 Cancún, México · Presencial o remoto · Disponible para prácticas o trabajo
 
-<img src="https://raw.githubusercontent.com/TanZng/TanZng/master/assets/hollor_knight3.gif" width="200"/>
-
----
-
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="50px" height="50px"> Tecnologías
-
-<!-- 1) Lenguajes y Frameworks (Front & Back) -->
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,cs,react,tailwind,nodejs,nestjs&theme=dark&perline=8" />
-  </a>
+  <a href="https://navah-k12.github.io/Portfolio/"><img src="assets/btn-portafolio.svg" alt="Ver portafolio" height="60"></a>
 </p>
 
-<!-- 2) Bases de datos y BaaS -->
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mysql,firebase,prisma&theme=dark&perline=8" />
-  </a>
+  <a href="https://www.linkedin.com/in/bryan-navarrete-46128134b"><img src="https://img.shields.io/badge/LINKEDIN-bryan--navarrete-ff5a1f?style=for-the-badge&labelColor=0d0d0e" alt="LinkedIn"></a>
+  <a href="mailto:navahca21@gmail.com"><img src="https://img.shields.io/badge/CORREO-navahca21%40gmail.com-ff5a1f?style=for-the-badge&labelColor=0d0d0e" alt="Correo"></a>
 </p>
 
-<!-- 3) Herramientas y otros -->
+<h2><img src="assets/seccion-02-movil.svg" alt="02 MÓVIL — Apps que caben en una mano." width="100%"></h2>
+
+**[Identity Dissolution · App móvil](https://github.com/Navah-k12/Identity_DIssolution_AppMovil)**<br>
+App complementaria del videojuego: Bestiario de monstruos que funciona sin internet, modelos 3D, realidad aumentada, guías, inventario y reseñas. Acceso con Firebase Auth y reseñas en Firestore.<br>
+`Kotlin` `Jetpack Compose` `MVVM` `Room` `Ktor` `Firebase` `ARCore`
+
+**[Fortnite Wiki](https://github.com/Navah-k12/ForniteWiki)**<br>
+Guía no oficial de Fortnite para Android: más de 16 000 cosméticos con búsqueda y filtros, mapa con zoom, noticias y tienda del día.<br>
+`Kotlin` `Jetpack Compose` `Material 3` `Retrofit` `Coroutines`
+
+<h2><img src="assets/seccion-03-web.svg" alt="03 WEB — Construir hacia arriba, piso por piso." width="100%"></h2>
+
+**Invitaciones Web** · _código privado, demo en el [portafolio](https://navah-k12.github.io/Portfolio/)_<br>
+Plataforma para diseñar y publicar invitaciones digitales (bodas, XV años, cumpleaños) con editor visual y confirmación de asistencia desde el celular. API con Clean Architecture, JWT, límite de peticiones y pruebas automáticas.<br>
+`.NET 10` `SQL Server` `React` `TypeScript` `Tailwind` `Docker` `GitHub Actions`
+
+**[Signal Runner (PWA)](https://github.com/Navah-k12/PWA_Service_Worker)**<br>
+Un juego que sigue funcionando sin internet. JavaScript puro, caché controlada a mano con Service Worker y página de respaldo offline.<br>
+`JavaScript` `Service Worker` `Canvas` `PWA`
+
+<h2><img src="assets/seccion-04-juegos.svg" alt="04 JUEGOS — Todo empieza como un juego." width="100%"></h2>
+
+**[Identity Dissolution · Videojuego](https://galaxyugc.itch.io/identity-dissolution)**<br>
+Videojuego 3D de Survival Horror con elementos roguelite. Disponible para Windows y macOS en itch.io.<br>
+`Unity` `C#` `Survival Horror`
+
+**[Monstruos Low-Poly 3D](https://github.com/Navah-k12/Low-Poly-3D-Models-for-a-Video-Game-Event)**<br>
+Modelos 3D low-poly de los monstruos del juego (Alto, Boca y más), hechos para el evento de videojuegos de la UT Cancún.<br>
+`3D` `Low-Poly` `Modelado`
+
+<h2><img src="assets/seccion-05-sobre-mi.svg" alt="05 SOBRE MÍ — Quién está detrás." width="100%"></h2>
+
+Me gusta el ámbito relacionado con las tecnologías, escuchar música mientras trabajo, hacer deporte e ir a la playa. En mis tiempos libres trabajo en proyectos personales, como videojuegos o apps móviles y web. No temo adaptarme a nuevos aprendizajes para seguir avanzando.
+
+> Me equivoco, aprendo y sigo. Mi destino lo escribo yo.
+
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscode,visualstudio,figma,linux,unity,discord&theme=dark&perline=10" />
-  </a>
+  <img src="assets/stack.svg" alt="Tecnologías: C#, Kotlin, JavaScript, TypeScript, HTML y CSS; Jetpack Compose, .NET, Unity, React, Tailwind, NestJS, Prisma ORM; MySQL, SQL Server, PostgreSQL, Firebase; Git, GitHub, Docker, Android Studio, VS Code, Blender, Figma; Ubuntu, Windows; Claude Code, Gemini, Open Code" width="100%">
 </p>
 
----
-
-<h2>Connect with me <img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="100px"> </h2>
-
-<a href='https://www.linkedin.com/in/bryan-navarrete-46128134b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app'>
-  <img width='32px' align='center' src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/linked-in-alt.svg"/>
-</a>
-
-<a href='https://github.com/Navah-k12'>
-  <img width='32px' align='center' src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/github.svg"/>
-</a>
+<p align="center">
+  <img src="assets/pie.svg" alt="NAVA. — Mi destino lo escribo yo." width="100%">
+</p>
