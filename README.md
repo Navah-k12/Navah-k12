@@ -56,7 +56,7 @@ Me gusta el ámbito relacionado con las tecnologías, escuchar música mientras 
 > Me equivoco, aprendo y sigo. Mi destino lo escribo yo.
 
 <p align="center">
-  <img src="assets/stack.svg" alt="Tecnologías: C#, Kotlin, JavaScript, TypeScript, HTML y CSS; Jetpack Compose, .NET, Unity, React, Tailwind, NestJS, Prisma ORM; MySQL, SQL Server, PostgreSQL, Firebase; Git, GitHub, Docker, Android Studio, VS Code, Blender, Figma; Ubuntu, Windows; Claude Code, Gemini, Open Code" width="100%">
+  <img src="assets/stack.svg" alt="Tecnologías: C#, Kotlin, JavaScript, TypeScript, HTML y CSS; Jetpack Compose, .NET, Unity, React, Tailwind, NestJS, Prisma ORM; MySQL, SQL Server, PostgreSQL, Firebase; Git, GitHub, Docker, Android Studio, VS Code, Blender, Figma; Ubuntu, Windows; Hermes, Claude Code, Gemini, Open Code" width="100%">
 </p>
 
 <p align="center">
