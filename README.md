@@ -1,21 +1,19 @@
-<h1 align="center">Hola, soy <a href="https://github.com/Aryagm">Bryan Navarrete</a><img src="https://github.com/Kathryn-Jie/Kathryn-Jie/blob/main/wave.gif" width="60px"/></h1>
+<h1 align="center">Hola, soy <a href="https://github.com/Navah-k12">Bryan Navarrete</a><img src="https://github.com/Kathryn-Jie/Kathryn-Jie/blob/main/wave.gif" width="60px"/></h1>
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Estudiante+de+Programación..&hearts;++;Back-End/Front-End,;Me+facina+el+desarrollo..,;Móvil+y+Videojuegos,;Amo+el+deporte🏐,;Abierto+a+nuevos+aprendizajes+y;Oportunidades..🧠">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Times+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Estudiante+de+Programación..&hearts;++;Back-End/Front-End,;Me+fascina+el+desarrollo..,;Móvil+y+Videojuegos,;Amo+el+deporte🏐,;Abierto+a+nuevos+aprendizajes+y;oportunidades..🧠">
   </a>
 </p>
 
 ## <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="50px"></picture> Acerca de mí
 
-<img align="right" src="https://media.giphy.com/media/QvpqTCiEcwtvx6wwJK/giphy.gif" width="270" height="270" frameBorder="0" class="giphy-embed" allowFullScreen>
+<img align="right" src="https://media.giphy.com/media/QvpqTCiEcwtvx6wwJK/giphy.gif" width="270" height="270">
 
 Soy estudiante de la Universidad Tecnológica de Cancún (UTC). Actualmente estoy estudiando Ingeniería en Desarrollo y Gestión de Software. Soy apasionado por aprender, desarrollar nuevas habilidades y mejorar cada día. Me gusta escuchar música mientras trabajo o aprendo cosas nuevas, hacer ejercicio y practicar deporte. También me interesan el desarrollo de videojuegos y el desarrollo móvil.
 
 - 🎓 &nbsp; Estoy titulado como Técnico Superior Universitario en Tecnologías de la Información.
-- 🎓 &nbsp; Actualmente estoy cursando mi último año de Ingeniería en Desarrollo y Gestiòn de Software.
-
-<img src="https://raw.githubusercontent.com/TanZng/TanZng/master/assets/hollor_knight3.gif" width="200"/>
+- 🎓 &nbsp; Actualmente estoy cursando mi último año de Ingeniería en Desarrollo y Gestión de Software.
 
 ---
 
