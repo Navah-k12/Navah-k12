@@ -1,30 +1,23 @@
-<h1 align="center">Bryan Navarrete</h1>
+<h1 align="center">Hola, soy <a href="https://github.com/Navah-k12">Bryan Navarrete</a><img src="https://github.com/Kathryn-Jie/Kathryn-Jie/blob/main/wave.gif" width="60px"/></h1>
 
 <p align="center">
-  Estudiante de Ingeniería en Desarrollo y Gestión de Software<br>
-  Apps móviles · Videojuegos · Desarrollo web
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Times+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Estudiante+de+Programación..&hearts;++;Back-End/Front-End,;Me+fascina+el+desarrollo..,;Móvil+y+Videojuegos,;Amo+el+deporte🏐,;Abierto+a+nuevos+aprendizajes+y;oportunidades..🧠">
+  </a>
 </p>
 
-<p align="center">
-  <a href="https://navah-k12.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portafolio-ff5a1f?style=for-the-badge&labelColor=0d0d0e" alt="Portafolio"></a>
-  <a href="https://raw.githubusercontent.com/Navah-k12/Portfolio/main/cv/CV_Bryan_Navarrete.pdf"><img src="https://img.shields.io/badge/CV-ecebe5?style=for-the-badge&labelColor=0d0d0e" alt="CV"></a>
-</p>
+## <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="50px"></picture> Acerca de mí
 
----
-
-## Sobre mí
-
-<img align="right" src="assets/laptop.png" width="260" alt="Ilustración de una laptop">
+<img align="right" src="https://media.giphy.com/media/QvpqTCiEcwtvx6wwJK/giphy.gif" width="270" height="270">
 
 Soy estudiante de la Universidad Tecnológica de Cancún (UTC). Actualmente estoy estudiando Ingeniería en Desarrollo y Gestión de Software. Soy apasionado por aprender, desarrollar nuevas habilidades y mejorar cada día. Me gusta escuchar música mientras trabajo o aprendo cosas nuevas, hacer ejercicio y practicar deporte. También me interesan el desarrollo de videojuegos y el desarrollo móvil.
 
 - 🎓 &nbsp; Estoy titulado como Técnico Superior Universitario en Tecnologías de la Información.
 - 🎓 &nbsp; Actualmente estoy cursando mi último año de Ingeniería en Desarrollo y Gestión de Software.
-- 🎮 &nbsp; Actualmente trabajo desarrollando un videojuego y aprendiendo cosas nuevas.
 
 ---
 
-## Tecnologías
+## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="50px" height="50px"> Tecnologías
 
 <!-- 1) Lenguajes -->
 <p align="center">
@@ -64,25 +57,22 @@ Soy estudiante de la Universidad Tecnológica de Cancún (UTC). Actualmente esto
   <img src="assets/herramientas-ia.svg" alt="SQL Server, Hermes, Claude Code, Gemini y Open Code" />
 </p>
 
-<!--
-  Para mostrar la canción que estoy escuchando (novatorem), despliega tu propia copia
-  y pega aquí tu URL de Vercel:
-
-  <p align="center">
-    <a href="https://TU-APP.vercel.app/api/redirect">
-      <img src="https://TU-APP.vercel.app/api/orchestrator?background_type=blur_dark&border_color=ff5a1f" width="100%" alt="Escuchando ahora" />
-    </a>
-  </p>
--->
-
 ---
 
-## Contacto
+<h2>Contáctame <img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="100px"> </h2>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/bryan-navarrete-46128134b"><img src="https://img.shields.io/badge/LinkedIn-0e76a8?style=flat-square&labelColor=0d0d0e" alt="LinkedIn"></a>
-  <a href="https://github.com/Navah-k12"><img src="https://img.shields.io/badge/GitHub-ecebe5?style=flat-square&labelColor=0d0d0e" alt="GitHub"></a>
-  <a href="mailto:navahca21@gmail.com"><img src="https://img.shields.io/badge/Correo-ff5a1f?style=flat-square&labelColor=0d0d0e" alt="Correo"></a>
-  <a href="https://navah-k12.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portafolio-ff5a1f?style=flat-square&labelColor=0d0d0e" alt="Portafolio"></a>
-  <a href="https://raw.githubusercontent.com/Navah-k12/Portfolio/main/cv/CV_Bryan_Navarrete.pdf"><img src="https://img.shields.io/badge/CV-ecebe5?style=flat-square&labelColor=0d0d0e" alt="CV"></a>
-</p>
+<a href='https://www.linkedin.com/in/bryan-navarrete-46128134b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app'>
+  <img width='32px' align='center' src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/linked-in-alt.svg"/>
+</a>&nbsp;&nbsp;
+
+<a href='https://github.com/Navah-k12'>
+  <img width='32px' align='center' src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/github.svg"/>
+</a>&nbsp;&nbsp;
+
+<a href='https://navah-k12.github.io/Portfolio/' title='Mi portafolio'>
+  <img width='32px' align='center' src="assets/icono-portafolio.svg" alt="Mi portafolio"/>
+</a>&nbsp;&nbsp;
+
+<a href='https://raw.githubusercontent.com/Navah-k12/Portfolio/main/cv/CV_Bryan_Navarrete.pdf' title='Descargar mi CV'>
+  <img width='32px' align='center' src="assets/icono-cv.svg" alt="Descargar mi CV"/>
+</a>
