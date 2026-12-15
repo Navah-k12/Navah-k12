@@ -34,7 +34,7 @@ Me gusta escuchar música mientras trabajo o aprendo, hacer ejercicio y practica
 | **Lenguajes** | <img src="https://skillicons.dev/icons?i=kotlin,cs,js,html,css&theme=dark" alt="kotlin,cs,js,html,css" /> |
 | **Frameworks y motores** | <img src="https://skillicons.dev/icons?i=dotnet,ktor,unity,react,tailwind,nodejs&theme=dark" alt="dotnet,ktor,unity,react,tailwind,nodejs" /> |
 | **Bases de datos** | <img src="https://skillicons.dev/icons?i=mysql,firebase,prisma&theme=dark" alt="mysql,firebase,prisma" /> <img src="assets/sqlserver.svg" height="48" alt="SQL Server" /> |
-| **Herramientas** | <img src="https://skillicons.dev/icons?i=git,github,docker,androidstudio,vscode,visualstudio,figma,blender,discord&theme=dark" alt="git,github,githubactions,docker,androidstudio,vscode,visualstudio,figma,blender,discord" /> |
+| **Herramientas** | <img src="https://skillicons.dev/icons?i=git,github,docker,androidstudio,vscode,visualstudio,figma,blender,discord&theme=dark" alt="Git, GitHub, Docker, Android Studio, VS Code, Visual Studio, Figma, Blender y Discord" /> |
 | **Sistemas** | <img src="https://skillicons.dev/icons?i=ubuntu,windows&theme=dark" alt="Ubuntu y Windows" /> |
 | **Inteligencia artificial** | <img src="assets/ia.svg" height="48" alt="Hermes, Claude Code, Gemini y Open Code" /> |
 
